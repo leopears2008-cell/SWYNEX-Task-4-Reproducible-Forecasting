@@ -1,0 +1,5 @@
+=== TASK 04 VALIDATION EVIDENCE: T02 - MISSING OR EMPTY INPUT ===
+Case 1 (Missing file) -> FileNotFoundError: Input file not found: C:/Users/pc/AppData/Local/Temp/tmpbbu8cahc/missing_practice_data.csv
+Case 2 (0-byte file) -> EmptyInputFileError: Input file is empty (0 bytes): C:/Users/pc/AppData/Local/Temp/tmpbbu8cahc/empty_zero_bytes.csv
+Case 3 (Header-only 0-row CSV) -> EmptyDatasetError: Input dataset contains 0 records; cannot proceed.
+No fabricated outputs generated: True

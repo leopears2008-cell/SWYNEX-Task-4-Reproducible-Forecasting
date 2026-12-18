@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swynex-task4-reproducible-forecasting"
+version = "1.0.0"
+description = "Swynex Technologies ML Engineer Internship Task 04: Reproducible Demand Forecasting Package"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "scikit-learn>=1.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+task4-forecast = "task4.package_runner:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

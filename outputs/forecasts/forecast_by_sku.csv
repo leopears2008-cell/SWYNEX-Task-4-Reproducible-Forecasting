@@ -1,0 +1,7 @@
+sku,model_name,is_selected_model,mae,rmse,smape,mean_error,max_absolute_error,holdout_observation_count,latest_observed_date,next_forecast_date,next_forecast_horizon,next_predicted_units,forecast_configuration_version
+SKU-01,Moving-Average Baseline,True,3.8182,5.3992,11.4147,0.7879,14.0,11,2026-02-23,2026-02-24,1,35.0,1.0.0
+SKU-01,Last-Value Baseline,False,4.8182,6.303,14.2196,0.0909,14.0,11,2026-02-23,2026-02-24,1,30.0,1.0.0
+SKU-02,Moving-Average Baseline,True,3.7273,4.6374,11.4808,0.9394,8.6667,11,2026-02-22,2026-02-23,1,36.666667,1.0.0
+SKU-02,Last-Value Baseline,False,4.8182,5.2829,15.003,0.2727,8.0,11,2026-02-22,2026-02-23,1,38.0,1.0.0
+SKU-03,Moving-Average Baseline,True,3.6667,4.1839,11.1173,0.5758,6.3333,11,2026-02-22,2026-02-23,1,33.333333,1.0.0
+SKU-03,Last-Value Baseline,False,4.4545,5.3683,13.6606,0.6364,9.0,11,2026-02-22,2026-02-23,1,37.0,1.0.0

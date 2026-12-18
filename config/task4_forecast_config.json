@@ -1,0 +1,83 @@
+{
+  "project_name": "Simulated Demand Forecasting",
+  "organization": "Swynex Technologies — ML Engineer Internship",
+  "task_number": "04",
+  "task_title": "Package Reproducible Forecast",
+  "configuration_version": "1.0.0",
+  "dataset_is_synthetic": true,
+  "dataset_path": "data/raw/practice-data.csv",
+  "dataset_sha256": "493261720c19661447f1f1b9633a262fc0f0c373771622e0c071172c427c3082",
+  "data_dictionary_path": "data/raw/data-dictionary.csv",
+  "working_dataset_path": "data/processed/working_dataset.csv",
+  "target_column": "units",
+  "date_column": "date",
+  "sku_column": "sku",
+  "promotion_column": "promotion",
+  "forecast_model_names": [
+    "moving_average_baseline",
+    "last_value_baseline"
+  ],
+  "selected_model": "moving_average_baseline",
+  "model_specifications": {
+    "moving_average_baseline": {
+      "display_name": "Moving-Average Baseline",
+      "model_type": "statistical_baseline",
+      "formula": "Forecast(t) = Mean(Actual(t-k), ..., Actual(t-1))",
+      "window": 3,
+      "uses_promotion_as_predictor": false,
+      "serialized_weights": false,
+      "reconstruction_note": "Deterministic statistical rule reconstructed directly from config and chronological history."
+    },
+    "last_value_baseline": {
+      "display_name": "Last-Value Baseline",
+      "model_type": "statistical_baseline",
+      "formula": "Forecast(t) = Actual(t-1)",
+      "window": 1,
+      "uses_promotion_as_predictor": false,
+      "serialized_weights": false,
+      "reconstruction_note": "Deterministic naive persistence rule reconstructed directly from config and chronological history."
+    }
+  },
+  "moving_average_window": 3,
+  "forecast_horizon": 1,
+  "chronological_split": {
+    "method": "per_sku_chronological_holdout",
+    "train_ratio": 0.8,
+    "min_train_obs": 1,
+    "min_test_obs": 1,
+    "shuffle": false
+  },
+  "missing_value_policy": {
+    "strategy": "reject_missing",
+    "silent_imputation": false,
+    "silent_drop": false
+  },
+  "validation_rules": {
+    "required_columns": [
+      "date",
+      "sku",
+      "units",
+      "promotion"
+    ],
+    "date_format": "%Y-%m-%d",
+    "sku_dtype": "string",
+    "allow_duplicate_sku_date": false,
+    "units_min": 0,
+    "units_integer_only": true,
+    "promotion_allowed_values": [
+      0,
+      1
+    ],
+    "verify_input_sha256": true
+  },
+  "output_directory": "outputs",
+  "output_files": {
+    "forecast_predictions": "outputs/forecasts/forecast_predictions.csv",
+    "forecast_comparison": "outputs/forecasts/forecast_comparison.csv",
+    "forecast_by_sku": "outputs/forecasts/forecast_by_sku.csv",
+    "forecast_metrics": "outputs/metrics/forecast_metrics.csv",
+    "forecast_run_metadata": "outputs/metadata/forecast_run_metadata.json",
+    "reproducibility_report": "outputs/metadata/reproducibility_report.json",
+    "input_manifest": "outputs/metadata/input_manifest.json"
+  }
+}

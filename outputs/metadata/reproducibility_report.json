@@ -1,0 +1,33 @@
+{
+  "input_hash": "493261720c19661447f1f1b9633a262fc0f0c373771622e0c071172c427c3082",
+  "config_hash": "5da4ab005a2ea9a2466471ef1b694026c640ce29a5aad82c37b54c67b53eab22",
+  "configuration_version": "1.0.0",
+  "execution_status": "PASSED",
+  "first_run_output_hashes": {
+    "forecast_by_sku": "df0bd979dc3216d0ac98c6bca4e5b7ef8485663d39d7f3487ee951681cd5746d",
+    "forecast_comparison": "9480689175517c29f8dea1a4cf28b1f7cde744bb5400f40929b4a57f18dc137b",
+    "forecast_metrics": "6e9057bc3f290e320a7882f4e7afe894101ae9a61225e446fa022360030e099f",
+    "forecast_predictions": "cf56550ce57e294817a9eddbd9eee6143cf64f590f32851d357fb2144085138c",
+    "forecast_run_metadata": "980345006a29cf89355f4f7cd43bf173d1f80c51236713989f1a6a92b8df1f26",
+    "input_manifest": "1c4c351a2806765c01b55899a0b4fb5fc9b34abeb02e2452a0cf1fa56967957a",
+    "working_dataset": "ee43bd9293aa74a0e2d99c45ae42c5d7c64958f04ea3606b08c421b257dce635"
+  },
+  "second_run_output_hashes": {
+    "forecast_by_sku": "df0bd979dc3216d0ac98c6bca4e5b7ef8485663d39d7f3487ee951681cd5746d",
+    "forecast_comparison": "9480689175517c29f8dea1a4cf28b1f7cde744bb5400f40929b4a57f18dc137b",
+    "forecast_metrics": "6e9057bc3f290e320a7882f4e7afe894101ae9a61225e446fa022360030e099f",
+    "forecast_predictions": "cf56550ce57e294817a9eddbd9eee6143cf64f590f32851d357fb2144085138c",
+    "forecast_run_metadata": "980345006a29cf89355f4f7cd43bf173d1f80c51236713989f1a6a92b8df1f26",
+    "input_manifest": "1c4c351a2806765c01b55899a0b4fb5fc9b34abeb02e2452a0cf1fa56967957a",
+    "working_dataset": "ee43bd9293aa74a0e2d99c45ae42c5d7c64958f04ea3606b08c421b257dce635"
+  },
+  "dataframe_equality_checks": {
+    "forecast_by_sku": true,
+    "forecast_comparison": true,
+    "forecast_metrics": true,
+    "forecast_predictions": true,
+    "working_dataset": true
+  },
+  "equality_result": true,
+  "differences_found": []
+}

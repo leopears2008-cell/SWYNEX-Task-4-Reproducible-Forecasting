@@ -1,0 +1,9 @@
+=== TASK 04 VALIDATION EVIDENCE: T03 - CONSTRAINT VIOLATIONS ===
+negative_units -> InvalidDomainValueError: Column 'units' cannot contain negative values. Found: [-5].
+invalid_promotion -> InvalidDomainValueError: Column 'promotion' must contain binary values 0 or 1. Found: [2].
+invalid_date -> InvalidDateError: Invalid calendar date encountered: day is out of range for month. You might want to try:
+    - passing `format` if your strings have a consistent format;
+    - passing `format='ISO8601'` if your strings are all ISO8601 but not necessarily in exactly the same format;
+    - passing `format='mixed'`, and the format will be inferred for each element individually. You might want to use `dayfirst` alongside this.
+duplicate_sku_date -> DuplicateKeyError: Duplicate (sku, date) combination(s) detected (2 conflicting rows). Sample keys: [{'sku': 'SKU-01', 'date': '2026-01-01'}].
+missing_required_value -> MissingValuesError: Missing (NaN/null) values detected in required columns: {'units': 1}.

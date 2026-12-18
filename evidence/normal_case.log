@@ -1,0 +1,20 @@
+=== TASK 04 VALIDATION EVIDENCE: T01 - NORMAL INPUT ===
+Config Path: config/task4_forecast_config.json (version=1.0.0)
+Config SHA-256: 5da4ab005a2ea9a2466471ef1b694026c640ce29a5aad82c37b54c67b53eab22
+Input Dataset: data/raw/practice-data.csv (synthetic=True)
+Input SHA-256: 493261720c19661447f1f1b9633a262fc0f0c373771622e0c071172c427c3082 (verified=True)
+Rows Validated: 160
+Selected Model: moving_average_baseline (window=3, horizon=1)
+Historical Holdout Rows (both models): 66
+Future Forecast Rows (both models): 6
+
+--- Overall Holdout Metrics ---
+             model_name  is_selected_model    mae   rmse   smape  mean_error  max_absolute_error  observation_count forecast_configuration_version
+Moving-Average Baseline               True 3.7374 4.7666 11.3376      0.7677                14.0                 33                          1.0.0
+    Last-Value Baseline              False 4.6970 5.6702 14.2944      0.3333                14.0                 33                          1.0.0
+
+--- Future Horizon=1 Forecasts ---
+forecast_date    sku  forecast_horizon  actual_units  last_value_forecast  moving_average_forecast  promotion
+   2026-02-24 SKU-01                 1           NaN                 30.0                35.000000        NaN
+   2026-02-23 SKU-02                 1           NaN                 38.0                36.666667        NaN
+   2026-02-23 SKU-03                 1           NaN                 37.0                33.333333        NaN

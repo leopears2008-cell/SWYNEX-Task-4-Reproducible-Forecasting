@@ -1,0 +1,3 @@
+# Preserve exact bytes of supplied datasets and templates across OS line endings
+data/raw/*.csv -text
+validation/validation-template.csv -text

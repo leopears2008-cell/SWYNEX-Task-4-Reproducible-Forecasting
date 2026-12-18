@@ -1,0 +1,124 @@
+{
+  "project_name": "Simulated Demand Forecasting",
+  "task_number": "04",
+  "configuration_version": "1.0.0",
+  "config_sha256": "5da4ab005a2ea9a2466471ef1b694026c640ce29a5aad82c37b54c67b53eab22",
+  "dataset_is_synthetic": true,
+  "input_dataset": "data/raw/practice-data.csv",
+  "input_sha256": "493261720c19661447f1f1b9633a262fc0f0c373771622e0c071172c427c3082",
+  "input_hash_verified": true,
+  "working_dataset": "data/processed/working_dataset.csv",
+  "selected_model": "moving_average_baseline",
+  "selected_model_display_name": "Moving-Average Baseline",
+  "comparison_models": [
+    "Moving-Average Baseline",
+    "Last-Value Baseline"
+  ],
+  "model_implementation_type": "deterministic_statistical_baseline",
+  "uses_promotion_as_predictor": false,
+  "moving_average_window": 3,
+  "forecast_horizon": 1,
+  "chronological_split": {
+    "method": "per_sku_chronological_holdout",
+    "train_ratio": 0.8,
+    "per_sku_summary": [
+      {
+        "sku": "SKU-01",
+        "total_records": 54,
+        "train_records": 43,
+        "test_records": 11,
+        "train_start_date": "2026-01-01",
+        "train_end_date": "2026-02-12",
+        "test_start_date": "2026-02-13",
+        "test_end_date": "2026-02-23"
+      },
+      {
+        "sku": "SKU-02",
+        "total_records": 53,
+        "train_records": 42,
+        "test_records": 11,
+        "train_start_date": "2026-01-01",
+        "train_end_date": "2026-02-11",
+        "test_start_date": "2026-02-12",
+        "test_end_date": "2026-02-22"
+      },
+      {
+        "sku": "SKU-03",
+        "total_records": 53,
+        "train_records": 42,
+        "test_records": 11,
+        "train_start_date": "2026-01-01",
+        "train_end_date": "2026-02-11",
+        "test_start_date": "2026-02-12",
+        "test_end_date": "2026-02-22"
+      }
+    ]
+  },
+  "dataset_validation": {
+    "row_count": 160,
+    "distinct_skus": [
+      "SKU-01",
+      "SKU-02",
+      "SKU-03"
+    ],
+    "date_range": [
+      "2026-01-01",
+      "2026-02-23"
+    ],
+    "units_range": [
+      15,
+      41
+    ],
+    "missing_value_counts": {
+      "date": 0,
+      "sku": 0,
+      "units": 0,
+      "promotion": 0
+    },
+    "duplicate_key_count": 0,
+    "total_calendar_gaps": 0,
+    "raw_preserved_parity": true
+  },
+  "forecast_summary": {
+    "excluded_incomplete_holdout_rows": 0,
+    "historical_holdout_rows_total": 66,
+    "future_forecast_rows_total": 6,
+    "overall_holdout_metrics": [
+      {
+        "model_name": "Moving-Average Baseline",
+        "is_selected_model": true,
+        "mae": 3.7374,
+        "rmse": 4.7666,
+        "smape": 11.3376,
+        "mean_error": 0.7677,
+        "max_absolute_error": 14.0,
+        "observation_count": 33,
+        "forecast_configuration_version": "1.0.0"
+      },
+      {
+        "model_name": "Last-Value Baseline",
+        "is_selected_model": false,
+        "mae": 4.697,
+        "rmse": 5.6702,
+        "smape": 14.2944,
+        "mean_error": 0.3333,
+        "max_absolute_error": 14.0,
+        "observation_count": 33,
+        "forecast_configuration_version": "1.0.0"
+      }
+    ]
+  },
+  "runtime_environment": {
+    "python_version": "3.12.10",
+    "pandas_version": "3.1.2",
+    "numpy_version": "2.5.5",
+    "scikit_learn_version": "1.10.0"
+  },
+  "output_sha256": {
+    "forecast_predictions": "cf56550ce57e294817a9eddbd9eee6143cf64f590f32851d357fb2144085138c",
+    "forecast_comparison": "9480689175517c29f8dea1a4cf28b1f7cde744bb5400f40929b4a57f18dc137b",
+    "forecast_by_sku": "df0bd979dc3216d0ac98c6bca4e5b7ef8485663d39d7f3487ee951681cd5746d",
+    "forecast_metrics": "6e9057bc3f290e320a7882f4e7afe894101ae9a61225e446fa022360030e099f",
+    "input_manifest": "1c4c351a2806765c01b55899a0b4fb5fc9b34abeb02e2452a0cf1fa56967957a"
+  }
+}

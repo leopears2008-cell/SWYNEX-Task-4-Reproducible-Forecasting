@@ -1,0 +1,28 @@
+{
+  "dataset_is_synthetic": true,
+  "dataset_description": "Swynex Technologies simulated demand forecasting practice dataset (synthetic).",
+  "original_input": {
+    "path": "data/raw/practice-data.csv",
+    "sha256": "493261720c19661447f1f1b9633a262fc0f0c373771622e0c071172c427c3082",
+    "expected_sha256": "493261720c19661447f1f1b9633a262fc0f0c373771622e0c071172c427c3082",
+    "hash_verified": true,
+    "file_size_bytes": 3866,
+    "row_count": 160,
+    "columns": [
+      "date",
+      "sku",
+      "units",
+      "promotion"
+    ],
+    "immutable_original_preserved": true
+  },
+  "working_dataset": {
+    "path": "data/processed/working_dataset.csv",
+    "sha256": "ee43bd9293aa74a0e2d99c45ae42c5d7c64958f04ea3606b08c421b257dce635",
+    "row_count": 160
+  },
+  "data_dictionary": {
+    "path": "data/raw/data-dictionary.csv",
+    "sha256": "c11a7447c8eb12575cc58bedb69946ba7c15c21ad2fd693eec9d615412f1928a"
+  }
+}
